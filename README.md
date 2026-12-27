@@ -31,4 +31,4 @@ b[i] = div ( G( Source(x,y) ) ) - Neighbor(target i) ;  // i=1..N
 ```
 
 ## Thanks
- - [Easyicon](https://www.easyicon.cc)
+ - Easyicon
